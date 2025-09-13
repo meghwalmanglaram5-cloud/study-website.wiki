@@ -1,23 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <title>Study Website</title>
+<meta charset="UTF-8">
+<title>Adoo PDF Website</title>
 </head>
 <body>
-  <h1>📚 मेरी पढ़ाई वेबसाइट</h1>
-  <p>यहाँ से अपने नोट्स और वीडियो खोलो:</p>
+<h1>📚 Adoo Study Website</h1>
 
-  <h2>हिंदी</h2>
-  <a href="sample-hindi.pdf">📂 हिंदी PDF</a><br>
-  <a href="https://www.youtube.com/watch?v=abcd1234">▶ हिंदी वीडियो</a>
+<h2>📖 हिंदी</h2>
+<a href="sample-hindi.pdf" target="_blank">📂 हिंदी PDF नोट्स</a><br>
+<a href="miya-nasiruddin.pdf" target="_blank">📂 मियाँ नसीरुद्दीन PDF नोट्स</a><br>
+<a href="https://youtu.be/YMvRARDfxTo?si=ej1WfH292zOVbemK" target="_blank">▶ मियाँ नसीरुद्दीन वीडियो</a>
 
-  <h2>अंग्रेज़ी</h2>
-  <a href="sample-english.pdf">📂 English PDF</a><br>
-  <a href="https://www.youtube.com/watch?v=wxyz5678">▶ English Video</a>
-
-  <h2>गणित</h2>
-  <a href="sample-math.pdf">📂 Math PDF</a><br>
-  <a href="https://www.youtube.com/watch?v=lmno9999">▶ Math Video</a>
+<h2>📘 English</h2>
+<a href="sample-english.pdf" target="_blank">📂 English PDF Notes</a>
 </body>
 </html>
